@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Làm bài</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container wide">
+    <header class="header"><h1>Làm bài</h1></header>
+
+    <main class="quiz-layout">
+      <section class="quiz-main card" id="quizMain">
+        <div class="quiz-header">
+          <div id="chapterTitle"></div>
+          <div id="progress">Câu 0/0</div>
+        </div>
+
+        <div id="questionArea" class="question-area"></div>
+
+        <div class="quiz-controls">
+          <button id="prevBtn" class="btn">Trước</button>
+          <button id="nextBtn" class="btn">Tiếp</button>
+          <button id="submitBtn" class="btn primary">Nộp bài</button>
+        </div>
+      </section>
+
+      <aside class="quiz-sidebar card">
+        <div class="timer" id="timer">Thời gian: 00:45:00</div>
+        <div id="navNumbers" class="nav-numbers"></div>
+        <div style="margin-top:12px;">
+          <button id="markBtn" class="btn">Đánh dấu kiểm tra lại</button>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

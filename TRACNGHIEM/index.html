@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trắc nghiệm - Trang đầu</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>TRẮC NGHIỆM</h1>
+    </header>
+
+    <main class="card">
+      <h2>Chào mừng - Bắt đầu ôn luyện</h2>
+      <p>Hệ thống có 10 chapter, mỗi chapter 20 câu.</p>
+
+      <div class="controls">
+        <button id="btnStart" class="btn primary">Bắt đầu</button>
+
+        <div class="search-box">
+          <input id="searchInput" placeholder="Tìm kiếm câu hỏi (nhập từ khóa)" />
+          <button id="btnSearch" class="btn">Tìm</button>
+        </div>
+      </div>
+
+      <div id="searchResults"></div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
